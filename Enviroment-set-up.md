@@ -35,6 +35,7 @@ _**# This document contains all the steps you need to go through to set up the d
    Re-type: 2016SIEtf  
    Hostname: Local / and type localhost  
    Finally click GO.   
+   Import and run the script tim14.sql
 
 6. Installing MYSQL  
    Click next until you get this message:   
@@ -61,4 +62,4 @@ _**# This document contains all the steps you need to go through to set up the d
 10. You can run the service by:  
    1.open cmd  
    2.type **mvn spring-boot:run**, but before that you need to enter the svc subfolder again using the cd  
-   3. you can run the service using localhost:8080, if a white page appears with some normal text, that means it works.   
+   3.you can run the service using localhost:8080, if a white page appears with some normal text, that means it works.  
