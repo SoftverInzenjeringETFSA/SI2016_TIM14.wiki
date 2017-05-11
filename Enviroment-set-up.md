@@ -1,11 +1,11 @@
-**# This document contains all the steps you need to go through to set up the development enviroment:**
+_**# This document contains all the steps you need to go through to set up the development enviroment:**_
 
 1. You have to install the following programs:  
-    Java 8 (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)  
-    Eclipse 4.5.0 (http://www.eclipse.org/downloads/packages/eclipse-standard-450-m1/marsm1)  
-    MySQL server (MySQL Connector/J 5.1.38, MySQL Fabric 1.5 & MySQL Utilities 1.5)  
-    Maven 3.3.9 (https://maven.apache.org/download.cgi)  
-    Node.js 6.10.2 (https://nodejs.org/dist/v6.10.2/node-v6.10.2-x64.msi)    
+    **Java 8** (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)  
+    **Eclipse 4.5.0** (http://www.eclipse.org/downloads/packages/eclipse-standard-450-m1/marsm1)  
+    **MySQL server** (MySQL Connector/J 5.1.38, MySQL Fabric 1.5 & MySQL Utilities 1.5)  
+    **Maven 3.3.9** (https://maven.apache.org/download.cgi)  
+    **Node.js 6.10.2** (https://nodejs.org/dist/v6.10.2/node-v6.10.2-x64.msi)    
 
 2. During the Eclipse installation, in case of any issues, follow the next steps:   
    https://www.ics.uci.edu/~pattis/common/handouts/pythoneclipsejava/eclipsepython.html
@@ -55,10 +55,10 @@
    
 9. Now for the frontend you need to:  
    1.open cmd  
-   2.type ember s, but before that you need to enter the webapp subfolder with cd  
+   2.type **ember s**, but before that you need to enter the webapp subfolder with cd  
    3.and run it with localhost:4200, not shutting the cmd down.    
 
 10. You can run the service by:  
    1.open cmd  
-   2.type mvn spring-boot:run, but before that you need to enter the svc subfolder again using the cd  
+   2.type **mvn spring-boot:run**, but before that you need to enter the svc subfolder again using the cd  
    3. you can run the service using localhost:8080, if a white page appears with some normal text, that means it works.   
